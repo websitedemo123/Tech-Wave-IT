@@ -1,0 +1,6 @@
+{
+  "name": "CraftGrid Studio",
+  "description": "Digital agency and website marketplace showcasing 20 ready-made, responsive website templates for businesses, portfolios, restaurants, and e-commerce brands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
